@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#F45A06">
+  <title>Poppi Social Media | Quản lý mạng xã hội đa kênh</title>
+  <meta name="description" content="Khám phá lịch đăng, hộp thư, báo cáo và công cụ theo dõi thảo luận của Poppi Social Media. So sánh giá tham khảo và gửi yêu cầu dùng thử.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Poppi Social Media | Quản lý mạng xã hội đa kênh">
+  <meta property="og:description" content="Khám phá lịch đăng, hộp thư, báo cáo và công cụ theo dõi thảo luận của Poppi Social Media. So sánh giá tham khảo và gửi yêu cầu dùng thử.">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Poppi">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Poppi Social Media","applicationCategory":"BusinessApplication","operatingSystem":"Web"}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Chuyển đến nội dung chính</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Poppi Trang chủ">
+        <svg class="brand-mark" width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="9" fill="#F45A06"/>
+          <path d="M10 22V10.5C10 9.67 10.67 9 11.5 9H17C20.04 9 22.5 11.24 22.5 14C22.5 16.76 20.04 19 17 19H13.5V22H10Z" fill="#FFFFFF"/>
+          <circle cx="17" cy="14" r="2.2" fill="#F45A06"/>
+        </svg>
+        <span class="brand-name" translate="no">poppi</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <ul class="nav-list">
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-sectors">
+              Giải pháp
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="mega-menu" id="menu-sectors" hidden>
+              <a href="marketing-research.html" class="mega-link">
+                <span class="mega-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 16l4-4 4 4 5-6"/></svg>
+                </span>
+                <span>
+                  <strong>Quảng cáo &amp; Nghiên cứu Thị trường</strong>
+                  <small>Chiến dịch quảng cáo và thăm dò dư luận.</small>
+                </span>
+              </a>
+              <a href="talent-education.html" class="mega-link">
+                <span class="mega-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </span>
+                <span>
+                  <strong>Việc làm &amp; Đào tạo</strong>
+                  <small>Giới thiệu việc làm và đào tạo chuyên môn.</small>
+                </span>
+              </a>
+              <a href="rnd-tech.html" class="mega-link">
+                <span class="mega-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+                </span>
+                <span>
+                  <strong>Khoa học công nghệ</strong>
+                  <small>Tự nhiên, Kỹ thuật, Y dược &amp; Nông nghiệp.</small>
+                </span>
+              </a>
+            </div>
+          </li>
+          <li class="nav-item"><a href="social-media.html" class="nav-link">Social Media</a></li>
+          <li class="nav-item"><a href="software.html" class="nav-link">Web &amp; App</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">Về Poppi</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="social-media.html#trial" class="btn btn-ghost">Yêu cầu dùng thử</a>
+        <a href="contact.html?sector=social" class="btn btn-primary">Nhận tư vấn</a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-controls="mobile-drawer" aria-label="Menu chính" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav aria-label="Menu di động">
+        <a href="index.html" class="mobile-nav-link">Trang chủ Poppi</a>
+        <a href="social-media.html" class="mobile-nav-link">Nền tảng Social Media</a>
+        <a href="software.html" class="mobile-nav-link">Phần mềm, website và ứng dụng</a>
+        <a href="marketing-research.html" class="mobile-nav-link">Quảng cáo &amp; Nghiên cứu Thị trường</a>
+        <a href="talent-education.html" class="mobile-nav-link">Tuyển dụng &amp; Đào tạo</a>
+        <a href="rnd-tech.html" class="mobile-nav-link">Khoa học công nghệ</a>
+        <a href="about.html" class="mobile-nav-link">Về Poppi</a>
+        <a href="contact.html?sector=social" class="mobile-nav-link">Liên hệ</a>
+        <div class="mobile-drawer-actions">
+          <a href="social-media.html#trial" class="btn btn-primary btn-full">Yêu cầu dùng thử</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="trial">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Poppi Social Media</p>
+          <h1 class="hero-title">Quản lý mọi kênh mạng xã hội từ một bàn làm việc gọn gàng.</h1>
+          <p class="hero-subtitle">
+            Lên lịch nội dung, giao tin nhắn cho người phụ trách và xem hiệu quả chiến dịch ngay trong một không gian làm việc chung.
+          </p>
+          <div class="hero-cta-row">
+            <button type="button" class="btn btn-primary btn-lg" data-open-demo="trial">Yêu cầu dùng thử</button>
+            <button type="button" class="btn btn-outline btn-lg" data-open-demo="demo">Đề nghị xem demo</button>
+          </div>
+          <p class="hero-note"><a href="#pricing">Xem giá tham khảo ↓</a></p>
+        </div>
+
+        <!-- Interactive Hero Product Mockup (Social Command Center) -->
+        <div class="hero-visual" aria-label="Mô phỏng giao diện quản trị mạng xã hội Poppi">
+          <div class="app-window">
+            <div class="app-window-bar">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="window-title">Poppi Social Workspace</div>
+              <div class="window-status">
+                <span class="live-dot" aria-hidden="true"></span>
+                Dữ liệu minh họa
+              </div>
+            </div>
+
+            <div class="app-window-body">
+              <!-- Mini Schedule Card -->
+              <div class="mock-panel">
+                <div class="mock-panel-head">
+                  <span class="mock-panel-title">Lịch xuất bản tuần này</span>
+                  <span class="mock-pill mock-pill-peach">Đã duyệt 12 bài</span>
+                </div>
+                <div class="schedule-list">
+                  <div class="schedule-row">
+                    <div class="channel-badge channel-fb">FB</div>
+                    <div class="schedule-info">
+                      <p class="schedule-name">Case study tối ưu tỷ lệ chốt đơn qua Inbox</p>
+                      <span class="schedule-meta">Hôm nay, 19:30 · Fanpage Chính</span>
+                    </div>
+                    <span class="status-tag status-ready">Chờ đăng</span>
+                  </div>
+                  <div class="schedule-row">
+                    <div class="channel-badge channel-tt">TT</div>
+                    <div class="schedule-info">
+                      <p class="schedule-name">Video hậu trường đóng gói đơn hàng 60s</p>
+                      <span class="schedule-meta">Ngày mai, 11:45 · TikTok Shop</span>
+                    </div>
+                    <span class="status-tag status-review">Chờ duyệt</span>
+                  </div>
+                  <div class="schedule-row">
+                    <div class="channel-badge channel-ig">IG</div>
+                    <div class="schedule-info">
+                      <p class="schedule-name">Carousel 8 trang hướng dẫn bảo quản sản phẩm</p>
+                      <span class="schedule-meta">Thứ 5, 20:00 · Instagram</span>
+                    </div>
+                    <span class="status-tag status-ready">Chờ đăng</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Mini Live Inbox Card -->
+              <div class="mock-panel mock-panel-inbox">
+                <div class="mock-panel-head">
+                  <span class="mock-panel-title">Hộp thư ưu tiên</span>
+                  <span class="mock-pill mock-pill-coral">3 chưa trả lời</span>
+                </div>
+                <div class="inbox-preview-item">
+                  <div class="inbox-avatar">ML</div>
+                  <div class="inbox-content">
+                    <div class="inbox-top">
+                      <strong>Minh Linh</strong>
+                      <span>Threads · 2 phút trước</span>
+                    </div>
+                    <p>Bên mình có gói cho team 5 người quản lý 12 fanpage cùng lúc không ạ?</p>
+                  </div>
+                </div>
+                <form class="quick-reply-form" id="hero-quick-reply">
+                  <input type="text" name="quickReply" autocomplete="off" class="quick-reply-input" value="Chào Linh, Poppi có gói Chuyên nghiệp hỗ trợ tối đa 15 kênh và 5 thành viên nhé!" aria-label="Trả lời nhanh tin nhắn mẫu">
+                  <button type="submit" class="quick-reply-btn">Thử trả lời</button>
+                </form>
+                <p class="quick-reply-feedback" id="hero-reply-feedback" aria-live="polite"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="workspace-section" id="workspace-tabs">
+      <div class="container">
+        <div class="section-header-left">
+          <h2>Bốn công cụ cho đội ngũ Social Media</h2>
+          <p>Chọn một công cụ để khám phá cách sử dụng với dữ liệu minh họa.</p>
+        </div>
+
+        <div class="tabs-bar" role="tablist" aria-label="Các phân hệ tính năng của Poppi">
+          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" aria-controls="panel-publishing" id="tab-publishing" data-tab="publishing">
+            Xuất bản & Lịch đăng
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-inbox" id="tab-inbox" data-tab="inbox">
+            Hộp thư Hợp nhất
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-analytics" id="tab-analytics" data-tab="analytics">
+            Báo cáo & Đo lường
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-listening" id="tab-listening" data-tab="listening">
+            Lắng nghe Thị trường
+          </button>
+        </div>
+
+        <div class="tab-panels-wrap">
+          <!-- Panel 1: Publishing -->
+          <div class="tab-panel is-active" role="tabpanel" id="panel-publishing" aria-labelledby="tab-publishing">
+            <div class="tab-grid">
+              <div class="tab-copy">
+                <h3>Lên lịch đa kênh, kiểm tra điểm cắt di động</h3>
+                <p>Xem trước bố cục bài viết và kiểm tra giới hạn 140 ký tự "Xem thêm" trước khi đăng.</p>
+                <ul class="feature-list">
+                  <li>Kéo thả đổi ngày đăng trực tiếp trên lịch.</li>
+                  <li>Gắn nhãn chiến dịch để lọc hiệu quả nhanh.</li>
+                  <li>Hỗ trợ bình luận đầu tiên và ẩn thẻ preview.</li>
+                </ul>
+                <button type="button" class="btn btn-outline" data-open-demo="demo">Đề nghị xem demo</button>
+              </div>
+              <div class="tab-mockup">
+                <div class="mockup-card">
+                  <div class="mockup-head">
+                    <strong>Tháng 12 · Lịch đa kênh</strong>
+                    <span class="mockup-tag">3 chiến dịch đang chạy</span>
+                  </div>
+                  <div class="calendar-mini-grid">
+                    <div class="cal-day">
+                      <span class="cal-date">Thứ 2 · 14</span>
+                      <div class="cal-pill cal-fb">FB · 10:00 Mẹo chọn phần mềm</div>
+                      <div class="cal-pill cal-li">LI · 14:00 Chia sẻ góc nhìn</div>
+                    </div>
+                    <div class="cal-day">
+                      <span class="cal-date">Thứ 3 · 15</span>
+                      <div class="cal-pill cal-tt">TT · 19:30 Video 45s</div>
+                      <div class="cal-pill cal-ig">IG · 20:15 Carousel</div>
+                    </div>
+                    <div class="cal-day cal-day-highlight">
+                      <span class="cal-date">Thứ 4 · 16 (Hôm nay)</span>
+                      <div class="cal-pill cal-fb">FB · 19:30 Case study</div>
+                      <div class="cal-pill cal-tt">TT · 21:00 Livestream recap</div>
+                    </div>
+                    <div class="cal-day">
+                      <span class="cal-date">Thứ 5 · 17</span>
+                      <div class="cal-pill cal-li">LI · 09:00 Báo cáo ngành</div>
+                    </div>
+                  </div>
+                  <div class="hook-checker">
+                    <div class="hook-checker-head">
+                      <label for="hook-test-input">Thử kiểm tra điểm cắt 140 ký tự trên di động</label>
+                      <span class="hook-counter" id="hook-counter">76/140 ký tự</span>
+                    </div>
+                    <input type="text" aria-label="Câu mở đầu minh họa" id="hook-test-input" name="hookTest" autocomplete="off" class="hook-test-input" value="Đừng gửi file Excel lịch đăng bài qua nhóm chat nữa nếu đội ngũ bạn có hơn 3 page.">
+                    <p class="hook-preview" id="hook-preview" aria-live="polite">Hiển thị trọn vẹn trước nút "Xem thêm" trên màn hình điện thoại.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 2: Inbox -->
+          <div class="tab-panel" role="tabpanel" id="panel-inbox" aria-labelledby="tab-inbox" hidden>
+            <div class="tab-grid">
+              <div class="tab-copy">
+                <h3>Gom bình luận và tin nhắn theo thứ tự ưu tiên</h3>
+                <p>Tách riêng khách hỏi mua và bình luận thường, phân công trực tiếp để không trả lời trùng.</p>
+                <ul class="feature-list">
+                  <li>Tự động ẩn bình luận spam hoặc chứa số điện thoại.</li>
+                  <li>Lưu sẵn mẫu câu trả lời nhanh cho bộ phận CSKH.</li>
+                  <li>Xem lịch sử tương tác cũ ngay cạnh khung chat.</li>
+                </ul>
+                <button type="button" class="btn btn-outline" data-open-demo="demo">Đề nghị xem demo</button>
+              </div>
+              <div class="tab-mockup">
+                <div class="mockup-card">
+                  <div class="mockup-head">
+                    <strong>Hộp thư đội ngũ (4 đang mở)</strong>
+                    <span class="mockup-tag">SLA trung bình: 4 phút</span>
+                  </div>
+                  <div class="inbox-thread-list">
+                    <div class="thread-item thread-active">
+                      <div class="thread-meta">
+                        <span class="channel-badge channel-fb">FB</span>
+                        <strong>Trần Quốc Bảo</strong>
+                        <span class="thread-time">Vừa xong</span>
+                      </div>
+                      <p>Cho mình xin báo giá gói Enterprise cho chuỗi 8 cửa hàng tại Hà Nội.</p>
+                      <div class="thread-assign">Giao cho: <span>Hà Phương (Sales)</span></div>
+                    </div>
+                    <div class="thread-item">
+                      <div class="thread-meta">
+                        <span class="channel-badge channel-tt">TT</span>
+                        <strong>ngocanh.studio</strong>
+                        <span class="thread-time">6 phút trước</span>
+                      </div>
+                      <p>Video này quay bằng app gì mà màu nét vậy shop ơi?</p>
+                      <div class="thread-assign">Giao cho: <span>Minh Tuấn (Social)</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 3: Analytics -->
+          <div class="tab-panel" role="tabpanel" id="panel-analytics" aria-labelledby="tab-analytics" hidden>
+            <div class="tab-grid">
+              <div class="tab-copy">
+                <h3>So sánh kết quả giữa các kênh</h3>
+                <p>Đo lượt lưu bài, chia sẻ tự nhiên và tốc độ phản hồi của từng nhân sự.</p>
+                <ul class="feature-list">
+                  <li>So sánh hiệu suất ảnh đơn, Carousel và video ngắn.</li>
+                  <li>Tự động gửi báo cáo tuần/tháng qua email.</li>
+                  <li>Theo dõi chuyển đổi tin nhắn và lượt nhấp link.</li>
+                </ul>
+                <button type="button" class="btn btn-outline" data-open-demo="demo">Đề nghị xem demo</button>
+              </div>
+              <div class="tab-mockup">
+                <div class="mockup-card">
+                  <div class="mockup-head">
+                    <strong>Tổng quan hiệu suất (Dữ liệu minh họa 30 ngày)</strong>
+                    <span class="mockup-tag">Tất cả 5 kênh</span>
+                  </div>
+                  <div class="kpi-row">
+                    <div class="kpi-box">
+                      <span class="kpi-label">Lượt tiếp cận tự nhiên</span>
+                      <strong class="kpi-val">184.200</strong>
+                      <span class="kpi-delta">+18,4%</span>
+                    </div>
+                    <div class="kpi-box">
+                      <span class="kpi-label">Lượt lưu & chia sẻ</span>
+                      <strong class="kpi-val">4.612</strong>
+                      <span class="kpi-delta">+26,1%</span>
+                    </div>
+                    <div class="kpi-box">
+                      <span class="kpi-label">Tỷ lệ phản hồi &lt;15p</span>
+                      <strong class="kpi-val">94,2%</strong>
+                      <span class="kpi-delta">+6,0%</span>
+                    </div>
+                  </div>
+                  <div class="bar-chart-visual" aria-hidden="true">
+                    <div class="bar-col" style="--h: 42%"><span>T1</span></div>
+                    <div class="bar-col" style="--h: 58%"><span>T2</span></div>
+                    <div class="bar-col" style="--h: 51%"><span>T3</span></div>
+                    <div class="bar-col" style="--h: 74%"><span>T4</span></div>
+                    <div class="bar-col" style="--h: 68%"><span>T5</span></div>
+                    <div class="bar-col is-peak" style="--h: 92%"><span>T6</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 4: Listening -->
+          <div class="tab-panel" role="tabpanel" id="panel-listening" aria-labelledby="tab-listening" hidden>
+            <div class="tab-grid">
+              <div class="tab-copy">
+                <h3>Theo dõi chủ đề nóng và sắc thái thảo luận</h3>
+                <p>Cảnh báo sớm phản hồi tiêu cực về thương hiệu để kịp thời xử lý.</p>
+                <ul class="feature-list">
+                  <li>Phân loại sắc thái Tích cực, Trung tính, Cần chú ý.</li>
+                  <li>Đo tần suất nhắc tên thương hiệu theo chiến dịch.</li>
+                  <li>Gợi ý chủ đề đang được cộng đồng quan tâm.</li>
+                </ul>
+                <button type="button" class="btn btn-outline" data-open-demo="demo">Đề nghị xem demo</button>
+              </div>
+              <div class="tab-mockup">
+                <div class="mockup-card">
+                  <div class="mockup-head">
+                    <strong>Luồng theo dõi từ khóa</strong>
+                    <span class="mockup-tag">Cập nhật theo giờ</span>
+                  </div>
+                  <div class="listening-list">
+                    <div class="listening-row">
+                      <span class="sentiment-dot sentiment-pos"></span>
+                      <div>
+                        <strong>"công cụ quản lý fanpage"</strong>
+                        <p>142 lượt nhắc mới trong 24h · Sắc thái tích cực 71%</p>
+                      </div>
+                    </div>
+                    <div class="listening-row">
+                      <span class="sentiment-dot sentiment-warn"></span>
+                      <div>
+                        <strong>"lỗi đăng video TikTok"</strong>
+                        <p>38 lượt thảo luận · Chủ yếu hỏi về khung hình 9:16</p>
+                      </div>
+                    </div>
+                    <div class="listening-row">
+                      <span class="sentiment-dot sentiment-neutral"></span>
+                      <div>
+                        <strong>"báo cáo social cuối tháng"</strong>
+                        <p>64 lượt nhắc · Quan tâm mẫu xuất file PDF cho khách hàng</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Workflow -->
+    <section class="workflow-band" id="workflow-section">
+      <div class="container workflow-grid">
+        <div class="workflow-left">
+          <h2>Minh họa quy trình duyệt bài</h2>
+          <p class="workflow-lead">
+            Giữ mọi góp ý nằm ngay cạnh bản nháp bài viết, không còn gửi file qua lại nhiều nhóm chat.
+          </p>
+
+          <div class="workflow-steps">
+            <button type="button" class="wf-step is-active" data-wf="draft">
+              <strong>Soạn thảo &amp; xem trước theo kênh</strong>
+              <span>Điều chỉnh caption riêng cho Facebook, TikTok, LinkedIn từ một bản gốc.</span>
+            </button>
+            <button type="button" class="wf-step" data-wf="approve">
+              <strong>Duyệt bài 1 chạm</strong>
+              <span>Quản lý hoặc khách hàng nhận xét trực tiếp, không cần cấp quyền trang.</span>
+            </button>
+            <button type="button" class="wf-step" data-wf="publish">
+              <strong>Xuất bản &amp; gom bình luận</strong>
+              <span>Bài lên sóng đúng hẹn, bình luận tự động đổ về hộp thư chung.</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="workflow-right">
+          <div class="wf-stage" id="wf-stage" aria-live="polite">
+            <div class="wf-card">
+              <div class="wf-card-header">
+                <span class="wf-badge" id="wf-badge">Bước soạn thảo</span>
+                <span class="wf-channel-set">FB · IG · LI</span>
+              </div>
+              <h3 aria-live="polite" id="wf-stage-title">Bản nháp bài viết chiến dịch Tháng 12</h3>
+              <p id="wf-stage-desc">
+                Nội dung đã được kiểm tra độ dài 140 ký tự đầu cho màn hình di động. Hình ảnh tỷ lệ 4:5 sắc nét, sẵn sàng chuyển sang bước duyệt nội bộ.
+              </p>
+              <div class="wf-comment-box">
+                <div class="wf-comment-author">Lan Anh (Content Lead) · 10 phút trước</div>
+                <p id="wf-stage-note">"Đã rút gọn câu mở đầu cho dễ đọc trên điện thoại. Nhờ team thiết kế xuất thêm phiên bản 9:16 cho Reels."</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Use Cases / Audience Solutions (Asymmetric Grid, avoiding identical card monotony) -->
+    <section class="use-cases" id="use-cases">
+      <div class="container">
+        <div class="section-header-left">
+          <h2>Tình huống sử dụng minh họa</h2>
+          <p>Phân quyền gọn nhẹ cho thương hiệu lẻ, chuỗi cửa hàng hoặc Agency.</p>
+        </div>
+
+        <div class="bento-solutions">
+          <article class="solution-featured">
+            <div>
+              <span class="solution-tag">Dành cho Agency & Studio</span>
+              <h3>Liên kết duyệt bài 1 chạm cho khách hàng</h3>
+              <p>Tách biệt từng không gian làm việc theo từng thương hiệu. Gửi một liên kết xem trước lịch tháng để khách hàng bấm duyệt bài ngay, không cần cấp mật khẩu quản trị Fanpage.</p>
+            </div>
+
+            <div class="client-approval-demo" id="client-approval-demo">
+              <div class="approval-head">
+                <span>Bản xem trước · Khách hàng: Cửa hàng minh họa</span>
+                <span class="approval-status" role="status" id="approval-status">Chờ khách duyệt</span>
+              </div>
+              <p class="approval-caption">Ra mắt thực đơn mùa lễ hội tại 12 cửa hàng Hà Nội từ 20/12. Đặt bàn trước qua Zalo OA để nhận ưu đãi nhóm 4 người.</p>
+              <div class="approval-actions">
+                <button type="button" class="approval-btn approval-btn-ok" id="btn-approve-demo">Bấm duyệt bài</button>
+                <button type="button" class="approval-btn approval-btn-edit" id="btn-revise-demo">Yêu cầu sửa</button>
+              </div>
+            </div>
+
+            <ul class="compact-bullets">
+              <li>Thư viện nội dung có thể dùng lại</li>
+              <li>Xuất báo cáo trắng (White-label) gắn logo riêng của Agency</li>
+            </ul>
+          </article>
+
+          <article class="solution-card">
+            <h3 class="solution-title-inline">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+              Doanh nghiệp Bán lẻ & F&amp;B
+            </h3>
+            <p>Đồng bộ thông điệp khuyến mãi tới hàng loạt trang chi nhánh cùng lúc, đồng thời kiểm soát chất lượng phản hồi bình luận của nhân viên trực page.</p>
+          </article>
+
+          <article class="solution-card">
+            <h3 class="solution-title-inline">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              Đội ngũ Marketing In-house
+            </h3>
+            <p>Giảm thời gian tổng hợp số liệu thủ công bằng Excel mỗi cuối tuần. Toàn bộ bài đăng, lịch chạy chiến dịch và phản hồi khách hàng nằm chung một dòng thời gian.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="pricing-section" id="pricing">
+      <div class="container">
+        <div class="section-header-center">
+          <h2>Giá tham khảo theo quy mô kênh</h2>
+          <p>Chọn kỳ thanh toán để so sánh chi phí. Poppi sẽ xác nhận mức giá và tính năng khi tư vấn.</p>
+
+          <div class="billing-toggle" role="group" aria-label="Chu kỳ thanh toán">
+            <button type="button" class="billing-btn is-active" data-billing="annual" aria-pressed="true">Thanh toán theo năm <span class="save-badge">Giá ưu đãi</span></button>
+            <button type="button" class="billing-btn" data-billing="monthly" aria-pressed="false">Thanh toán theo tháng</button>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card">
+            <div class="price-head">
+              <h3>Khởi đầu</h3>
+              <p>Dành cho nhóm nhỏ hoặc thương hiệu mới xây dựng kênh.</p>
+            </div>
+            <div class="price-amount">
+              <strong class="price-number" data-annual="790.000đ" data-monthly="990.000đ">790.000đ</strong>
+              <span>/ tháng</span>
+            </div>
+            <p class="total" aria-live="polite">Tổng 9.480.000đ/năm</p>
+            <button type="button" class="btn btn-outline btn-full" data-open-demo="trial" data-plan="Khởi đầu">Yêu cầu dùng thử</button>
+            <ul class="price-features">
+              <li>Kết nối tối đa 5 kênh mạng xã hội</li>
+              <li>2 tài khoản thành viên</li>
+              <li>Lên lịch bài viết đa kênh</li>
+              <li>Hộp thư hợp nhất cơ bản</li>
+            </ul>
+          </article>
+
+          <article class="price-card price-card-popular">
+            <div class="popular-ribbon">Cho đội nhóm</div>
+            <div class="price-head">
+              <h3>Chuyên nghiệp</h3>
+              <p>Phù hợp cho đội ngũ marketing cần duyệt bài và báo cáo sâu.</p>
+            </div>
+            <div class="price-amount">
+              <strong class="price-number" data-annual="1.890.000đ" data-monthly="2.390.000đ">1.890.000đ</strong>
+              <span>/ tháng</span>
+            </div>
+            <p class="total" aria-live="polite">Tổng 22.680.000đ/năm</p>
+            <button type="button" class="btn btn-primary btn-full" data-open-demo="trial" data-plan="Chuyên nghiệp">Yêu cầu dùng thử</button>
+            <ul class="price-features">
+              <li>Kết nối tối đa 15 kênh mạng xã hội</li>
+              <li>5 tài khoản thành viên</li>
+              <li>Quy trình duyệt bài 2 lớp & phân công Inbox</li>
+              <li>Báo cáo hiệu suất & xuất PDF tự động</li>
+              <li>Theo dõi 10 từ khóa Social Listening</li>
+            </ul>
+          </article>
+
+          <article class="price-card">
+            <div class="price-head">
+              <h3>Doanh nghiệp</h3>
+              <p>Thiết kế riêng cho Agency và doanh nghiệp đa thương hiệu.</p>
+            </div>
+            <div class="price-amount">
+              <strong class="price-number" data-annual="Liên hệ" data-monthly="Liên hệ">Liên hệ</strong>
+              <span>tư vấn riêng</span>
+            </div>
+            <button type="button" class="btn btn-outline btn-full" data-open-demo="quote" data-plan="Doanh nghiệp">Yêu cầu báo giá</button>
+            <ul class="price-features">
+              <li>Số kênh theo nhu cầu triển khai</li>
+              <li>Phân quyền chi tiết theo từng chi nhánh</li>
+              <li>Báo cáo White-label & tích hợp API nội bộ</li>
+              <li>Hỗ trợ triển khai 1-1 và đào tạo nhân sự</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="block tint" id="faq">
+      <div class="container">
+        <h2>Câu hỏi thường gặp</h2>
+        <details><summary>Nên chọn gói nào cho đội ngũ của tôi?</summary><p>Gói Khởi đầu dành cho tối đa 5 kênh và 2 thành viên. Nếu cần duyệt bài theo nhóm, hãy xem gói Chuyên nghiệp. Với quy mô lớn hơn, bạn có thể đề nghị báo giá riêng.</p></details>
+        <details><summary>Tôi được dùng thử như thế nào?</summary><p>Chọn “Yêu cầu dùng thử” và gửi số kênh cần quản lý. Poppi sẽ trao đổi về phạm vi và thời gian dùng thử trước khi cấp quyền truy cập.</p></details>
+        <details><summary>Tôi có thể xem demo trước khi chọn gói không?</summary><p>Có. Hãy gửi yêu cầu xem demo và ghi rõ quy trình bạn muốn xem trong ô nhu cầu.</p></details>
+      </div>
+    </section>
+    <section class="block brand-band" id="about-poppi">
+      <div class="container">
+        <h2>Trao đổi cùng Poppi về các kênh của bạn</h2>
+        <button class="btn btn-apricot btn-lg" data-open-demo="trial">Yêu cầu dùng thử</button>
+      </div>
+    </section>
+    <dialog id="demo-modal" aria-labelledby="modal-title">
+      <button type="button" class="dismiss" aria-label="Đóng">×</button>
+      <h2 id="modal-title">Yêu cầu dùng thử</h2>
+      <p id="selection"></p>
+      <form class="lead" data-lead>
+          <p role="status">Biểu mẫu chưa kết nối. Hiện chưa thể gửi yêu cầu.</p>
+          <fieldset disabled>
+            <legend class="visually-hidden">Thông tin liên hệ</legend>
+            <label>Họ và tên<input name="name" autocomplete="name" required maxlength="100" pattern=".*\S.*"></label>
+            <label>Email công việc<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+            <label>Điện thoại (tùy chọn)<input type="tel" name="phone" autocomplete="tel" maxlength="25"></label>
+            <input type="hidden" name="sector" value="social">
+            <label>Số kênh quản lý
+              <select name="channels"><option>1–5</option><option>6–15</option><option>Trên 15</option></select>
+            </label>
+            <label class="wide">Nhu cầu (tùy chọn)<textarea name="message" rows="3" maxlength="2500" placeholder="Mục tiêu, quy mô đội ngũ hoặc thời gian dự kiến…"></textarea></label>
+            <p class="wide">Poppi sử dụng thông tin này để phản hồi yêu cầu của bạn qua Formspree. <a href="privacy.html" target="_blank" rel="noopener">Quyền riêng tư</a></p>
+            <button type="submit" class="btn btn-primary btn-lg wide">Gửi yêu cầu</button>
+          </fieldset>
+        </form>
+    </dialog>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo"><img src="favicon.svg" width="32" height="32" alt=""><span class="brand-name">poppi</span></a>
+          <p>Công ty Cổ phần Công nghệ Poppi</p>
+          <p>Số 5 Mạc Thị Bưởi, Phường Vĩnh Tuy, Quận Hai Bà Trưng, Hà Nội</p>
+        </div>
+        <div class="footer-col">
+          <h2>Giải pháp</h2>
+          <a href="social-media.html">Poppi Social Media</a>
+          <a href="software.html">Phát triển phần mềm</a>
+          <a href="software.html#pricing">Gói website và ứng dụng</a>
+          <a href="marketing-research.html">Quảng cáo và nghiên cứu</a>
+          <a href="talent-education.html">Tuyển dụng và đào tạo</a>
+          <a href="rnd-tech.html">Khoa học công nghệ</a>
+        </div>
+        <div class="footer-col">
+          <h2>Poppi Social Media</h2>
+          <a href="social-media.html#workspace-tabs">Khám phá tính năng</a>
+          <a href="social-media.html#pricing">Giá tham khảo</a>
+          <a href="social-media.html#faq">Câu hỏi thường gặp</a>
+          <a href="social-media.html#trial">Yêu cầu dùng thử</a>
+        </div>
+        <div class="footer-col">
+          <h2>Doanh nghiệp</h2>
+          <a href="about.html">Về Poppi</a>
+          <a href="contact.html?sector=social">Liên hệ tư vấn</a>
+          <a href="privacy.html">Quyền riêng tư</a>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 Công ty Cổ phần Công nghệ Poppi</div>
+    </div>
+  </footer>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+
