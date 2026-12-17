@@ -14,12 +14,10 @@
   <meta property="og:site_name" content="Poppi">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Poppi Social Media","applicationCategory":"BusinessApplication","operatingSystem":"Web"}</script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet">
+  <link rel="preload" as="font" type="font/woff2" href="fonts/be-latin-700.woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="page-social-media">
   <a class="skip-link" href="#main-content">Chuyển đến nội dung chính</a>
 
   <!-- Top Navigation -->
@@ -36,9 +34,11 @@
 
       <nav class="main-nav" aria-label="Điều hướng chính">
         <ul class="nav-list">
+          <li class="nav-item"><a href="social-media.html" class="nav-link">Social Media</a></li>
+          <li class="nav-item"><a href="software.html" class="nav-link">Web &amp; App</a></li>
           <li class="nav-item has-dropdown">
             <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-sectors">
-              Giải pháp
+              Dịch vụ khác
               <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                 <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
@@ -49,7 +49,7 @@
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 16l4-4 4 4 5-6"/></svg>
                 </span>
                 <span>
-                  <strong>Quảng cáo &amp; Nghiên cứu Thị trường</strong>
+                  <strong>Quảng cáo và nghiên cứu thị trường</strong>
                   <small>Chiến dịch quảng cáo và thăm dò dư luận.</small>
                 </span>
               </a>
@@ -58,7 +58,7 @@
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
                 </span>
                 <span>
-                  <strong>Việc làm &amp; Đào tạo</strong>
+                  <strong>Tuyển dụng và đào tạo</strong>
                   <small>Giới thiệu việc làm và đào tạo chuyên môn.</small>
                 </span>
               </a>
@@ -73,15 +73,12 @@
               </a>
             </div>
           </li>
-          <li class="nav-item"><a href="social-media.html" class="nav-link">Social Media</a></li>
-          <li class="nav-item"><a href="software.html" class="nav-link">Web &amp; App</a></li>
           <li class="nav-item"><a href="about.html" class="nav-link">Về Poppi</a></li>
         </ul>
       </nav>
 
       <div class="header-actions">
-        <a href="social-media.html#trial" class="btn btn-ghost">Yêu cầu dùng thử</a>
-        <a href="contact.html?sector=social" class="btn btn-primary">Nhận tư vấn</a>
+        <a href="#trial" class="btn btn-primary">Yêu cầu dùng thử <span aria-hidden="true">↗</span></a>
         <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-controls="mobile-drawer" aria-label="Menu chính" aria-expanded="false">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
             <path d="M4 7h16M4 12h16M4 17h16"/>
@@ -100,9 +97,7 @@
         <a href="rnd-tech.html" class="mobile-nav-link">Khoa học công nghệ</a>
         <a href="about.html" class="mobile-nav-link">Về Poppi</a>
         <a href="contact.html?sector=social" class="mobile-nav-link">Liên hệ</a>
-        <div class="mobile-drawer-actions">
-          <a href="social-media.html#trial" class="btn btn-primary btn-full">Yêu cầu dùng thử</a>
-        </div>
+        <a href="index.html#portfolio" class="mobile-nav-link">Giao diện mẫu</a>
       </nav>
     </div>
   </header>
@@ -112,7 +107,7 @@
       <div class="container hero-grid">
         <div class="hero-copy">
           <p class="eyebrow">Poppi Social Media</p>
-          <h1 class="hero-title">Quản lý mọi kênh mạng xã hội từ một bàn làm việc gọn gàng.</h1>
+          <h1 class="hero-title">Quản lý mạng xã hội <em>trên một màn hình.</em></h1>
           <p class="hero-subtitle">
             Lên lịch nội dung, giao tin nhắn cho người phụ trách và xem hiệu quả chiến dịch ngay trong một không gian làm việc chung.
           </p>
@@ -208,16 +203,16 @@
 
         <div class="tabs-bar" role="tablist" aria-label="Các phân hệ tính năng của Poppi">
           <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" aria-controls="panel-publishing" id="tab-publishing" data-tab="publishing">
-            Xuất bản & Lịch đăng
+            Lịch đăng
           </button>
           <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-inbox" id="tab-inbox" data-tab="inbox">
-            Hộp thư Hợp nhất
+            Hộp thư
           </button>
           <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-analytics" id="tab-analytics" data-tab="analytics">
-            Báo cáo & Đo lường
+            Báo cáo
           </button>
           <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-listening" id="tab-listening" data-tab="listening">
-            Lắng nghe Thị trường
+            Thảo luận
           </button>
         </div>
 
@@ -226,8 +221,8 @@
           <div class="tab-panel is-active" role="tabpanel" id="panel-publishing" aria-labelledby="tab-publishing">
             <div class="tab-grid">
               <div class="tab-copy">
-                <h3>Lên lịch đa kênh, kiểm tra điểm cắt di động</h3>
-                <p>Xem trước bố cục bài viết và kiểm tra giới hạn 140 ký tự "Xem thêm" trước khi đăng.</p>
+                <h3>Xem trước lịch đăng đa kênh</h3>
+                <p>Thử câu mở đầu với mốc 140 ký tự minh họa. Độ dài hiển thị thực tế tùy nền tảng và thiết bị.</p>
                 <ul class="feature-list">
                   <li>Kéo thả đổi ngày đăng trực tiếp trên lịch.</li>
                   <li>Gắn nhãn chiến dịch để lọc hiệu quả nhanh.</li>
@@ -264,7 +259,7 @@
                   </div>
                   <div class="hook-checker">
                     <div class="hook-checker-head">
-                      <label for="hook-test-input">Thử kiểm tra điểm cắt 140 ký tự trên di động</label>
+                      <label for="hook-test-input">Thử câu mở đầu · Mốc tham khảo 140 ký tự</label>
                       <span class="hook-counter" id="hook-counter">76/140 ký tự</span>
                     </div>
                     <input type="text" aria-label="Câu mở đầu minh họa" id="hook-test-input" name="hookTest" autocomplete="off" class="hook-test-input" value="Đừng gửi file Excel lịch đăng bài qua nhóm chat nữa nếu đội ngũ bạn có hơn 3 page.">
@@ -279,7 +274,7 @@
           <div class="tab-panel" role="tabpanel" id="panel-inbox" aria-labelledby="tab-inbox" hidden>
             <div class="tab-grid">
               <div class="tab-copy">
-                <h3>Gom bình luận và tin nhắn theo thứ tự ưu tiên</h3>
+                <h3>Ưu tiên hội thoại cần trả lời</h3>
                 <p>Tách riêng khách hỏi mua và bình luận thường, phân công trực tiếp để không trả lời trùng.</p>
                 <ul class="feature-list">
                   <li>Tự động ẩn bình luận spam hoặc chứa số điện thoại.</li>
@@ -477,12 +472,12 @@
             <div>
               <span class="solution-tag">Dành cho Agency & Studio</span>
               <h3>Liên kết duyệt bài 1 chạm cho khách hàng</h3>
-              <p>Tách biệt từng không gian làm việc theo từng thương hiệu. Gửi một liên kết xem trước lịch tháng để khách hàng bấm duyệt bài ngay, không cần cấp mật khẩu quản trị Fanpage.</p>
+              <p>Gửi khách hàng bản xem trước để họ duyệt bài ngay trên lịch của từng thương hiệu.</p>
             </div>
 
             <div class="client-approval-demo" id="client-approval-demo">
               <div class="approval-head">
-                <span>Bản xem trước · Khách hàng: Cửa hàng minh họa</span>
+                <span>Bài đăng mẫu</span>
                 <span class="approval-status" role="status" id="approval-status">Chờ khách duyệt</span>
               </div>
               <p class="approval-caption">Ra mắt thực đơn mùa lễ hội tại 12 cửa hàng Hà Nội từ 20/12. Đặt bàn trước qua Zalo OA để nhận ưu đãi nhóm 4 người.</p>
@@ -587,6 +582,24 @@
             </ul>
           </article>
         </div>
+        <details class="comparison">
+          <summary>So sánh tính năng ba gói</summary>
+          <div tabindex="0" role="region" aria-label="Bảng tính năng theo gói">
+            <table>
+              <caption>Phạm vi tham khảo. Các mục cần tư vấn sẽ được xác nhận khi báo giá.</caption>
+              <thead><tr><th scope="col">Tính năng</th><th scope="col">Khởi đầu</th><th scope="col">Chuyên nghiệp</th><th scope="col">Doanh nghiệp</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Số kênh</th><td>Tối đa 5</td><td>Tối đa 15</td><td>Theo yêu cầu</td></tr>
+                <tr><th scope="row">Thành viên</th><td>2</td><td>5</td><td>Theo yêu cầu</td></tr>
+                <tr><th scope="row">Xuất bản</th><td>Lịch đa kênh</td><td>Duyệt bài 2 lớp</td><td>Theo quy trình riêng</td></tr>
+                <tr><th scope="row">Hộp thư</th><td>Cơ bản</td><td>Phân công hội thoại</td><td>Theo yêu cầu</td></tr>
+                <tr><th scope="row">Báo cáo</th><td>Cần tư vấn</td><td>Xuất PDF tự động</td><td>Gắn thương hiệu riêng</td></tr>
+                <tr><th scope="row">Phân quyền</th><td>Cần tư vấn</td><td>Duyệt theo cấp</td><td>Theo chi nhánh</td></tr>
+                <tr><th scope="row">Tích hợp</th><td>Cần tư vấn</td><td>Cần tư vấn</td><td>API nội bộ</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
       </div>
     </section>
     <section class="block tint" id="faq">
@@ -652,6 +665,7 @@
         <div class="footer-col">
           <h2>Doanh nghiệp</h2>
           <a href="about.html">Về Poppi</a>
+          <a href="index.html#portfolio">Giao diện mẫu</a>
           <a href="contact.html?sector=social">Liên hệ tư vấn</a>
           <a href="privacy.html">Quyền riêng tư</a>
         </div>
@@ -663,4 +677,3 @@
   <script src="app.js"></script>
 </body>
 </html>
-

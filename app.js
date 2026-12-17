@@ -59,9 +59,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
+      const activeMenu = document.querySelector('.nav-trigger[aria-expanded="true"]');
       closeAllMenus();
+      activeMenu?.focus();
       closeMobileDrawer(true);
-
     }
   });
 
@@ -75,6 +76,37 @@ document.addEventListener('DOMContentLoaded', () => {
 
     mobileDrawer.querySelectorAll('a, button').forEach((el) => {
       el.addEventListener('click', () => closeMobileDrawer(false));
+    });
+  }
+
+  // Keep the mobile navigation in sync with the desktop breakpoint.
+  const desktop = window.matchMedia('(min-width: 1001px)');
+  desktop.addEventListener('change', () => {
+    closeAllMenus();
+    closeMobileDrawer();
+  });
+
+  const header = document.querySelector('.site-header');
+  function updateHeader() {
+    header.classList.toggle('scrolled', window.scrollY > 12);
+  }
+  updateHeader();
+  window.addEventListener('scroll', updateHeader, { passive: true });
+
+  const filters = document.querySelector('.filters');
+  if (filters) {
+    const projects = document.querySelectorAll('[data-category]');
+    filters.hidden = false;
+    filters.addEventListener('click', (event) => {
+      const option = event.target.closest('[data-filter]');
+      if (!option) return;
+      const category = option.dataset.filter;
+      for (const button of filters.querySelectorAll('button')) {
+        button.setAttribute('aria-pressed', String(button === option));
+      }
+      for (const project of projects) {
+        project.hidden = Boolean(category && project.dataset.category !== category);
+      }
     });
   }
 
@@ -252,7 +284,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   document.addEventListener('click', (event) => {
-    const action = event.target.closest('.btn, .tiles a');
+    const action = event.target.closest('.btn, .tiles a, .projects a, .solution-strip a');
     if (action && action.type !== 'submit') {
       track('poppi_cta', { label: action.textContent.trim() });
     }
@@ -291,12 +323,35 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     function openTrial() {
       if (location.hash !== '#trial') return;
-      history.replaceState(null, '', location.pathname + location.search);
+      try {
+        history.replaceState(history.state, '', location.pathname + location.search);
+      } catch (error) {
+        if (error.name !== 'SecurityError') throw error;
+      }
       showRequest('trial');
     }
     window.addEventListener('hashchange', openTrial);
     openTrial();
   }
+
+  const compactPrices = window.matchMedia('(max-width: 740px)');
+  document.querySelectorAll('.price-features').forEach((list) => {
+    const details = document.createElement('details');
+    const summary = document.createElement('summary');
+    summary.textContent = 'Tính năng trong gói';
+    details.className = 'plan-details';
+    details.append(summary);
+    function updateLayout() {
+      if (compactPrices.matches) {
+        list.before(details);
+        details.append(list);
+      } else if (details.isConnected) {
+        details.replaceWith(list);
+      }
+    }
+    updateLayout();
+    compactPrices.addEventListener('change', updateLayout);
+  });
 
   document.querySelectorAll('[data-lead]').forEach((form) => {
     const fields = form.querySelector('fieldset');
