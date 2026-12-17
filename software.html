@@ -14,12 +14,10 @@
   <meta property="og:site_name" content="Poppi">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Công ty Cổ phần Công nghệ Poppi","alternateName":"Poppi"}</script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet">
+  <link rel="preload" as="font" type="font/woff2" href="fonts/be-latin-700.woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="page-software">
   <a class="skip-link" href="#main-content">Chuyển đến nội dung chính</a>
 
   <!-- Top Navigation -->
@@ -36,9 +34,11 @@
 
       <nav class="main-nav" aria-label="Điều hướng chính">
         <ul class="nav-list">
+          <li class="nav-item"><a href="social-media.html" class="nav-link">Social Media</a></li>
+          <li class="nav-item"><a href="software.html" class="nav-link">Web &amp; App</a></li>
           <li class="nav-item has-dropdown">
             <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="menu-sectors">
-              Giải pháp
+              Dịch vụ khác
               <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                 <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
@@ -49,7 +49,7 @@
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 16l4-4 4 4 5-6"/></svg>
                 </span>
                 <span>
-                  <strong>Quảng cáo &amp; Nghiên cứu Thị trường</strong>
+                  <strong>Quảng cáo và nghiên cứu thị trường</strong>
                   <small>Chiến dịch quảng cáo và thăm dò dư luận.</small>
                 </span>
               </a>
@@ -58,7 +58,7 @@
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
                 </span>
                 <span>
-                  <strong>Việc làm &amp; Đào tạo</strong>
+                  <strong>Tuyển dụng và đào tạo</strong>
                   <small>Giới thiệu việc làm và đào tạo chuyên môn.</small>
                 </span>
               </a>
@@ -73,15 +73,12 @@
               </a>
             </div>
           </li>
-          <li class="nav-item"><a href="social-media.html" class="nav-link">Social Media</a></li>
-          <li class="nav-item"><a href="software.html" class="nav-link">Web &amp; App</a></li>
           <li class="nav-item"><a href="about.html" class="nav-link">Về Poppi</a></li>
         </ul>
       </nav>
 
       <div class="header-actions">
-        <a href="#pricing" class="btn btn-ghost">Xem gói phần mềm</a>
-        <a href="contact.html?sector=software" class="btn btn-primary">Nhận tư vấn</a>
+        <a href="contact.html?sector=software" class="btn btn-primary">Nhận báo giá <span aria-hidden="true">↗</span></a>
         <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-controls="mobile-drawer" aria-label="Menu chính" aria-expanded="false">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
             <path d="M4 7h16M4 12h16M4 17h16"/>
@@ -100,23 +97,24 @@
         <a href="rnd-tech.html" class="mobile-nav-link">Khoa học công nghệ</a>
         <a href="about.html" class="mobile-nav-link">Về Poppi</a>
         <a href="contact.html?sector=software" class="mobile-nav-link">Liên hệ</a>
-        <div class="mobile-drawer-actions">
-          <a href="#pricing" class="btn btn-primary btn-full">Xem gói phần mềm</a>
-        </div>
+        <a href="index.html#portfolio" class="mobile-nav-link">Giao diện mẫu</a>
       </nav>
     </div>
   </header>
 
   <main id="main-content">
     <section class="intro">
-      <div class="container ">
+      <div class="container hero-grid">
         <div class="intro-copy">
           <p class="eyebrow">Phát triển phần mềm</p>
           <h1>Website và ứng dụng theo nhu cầu doanh nghiệp</h1>
           <p class="summary">Bạn cần một kênh bán hàng trực tuyến, ứng dụng cho khách hàng hay công cụ quản lý nội bộ? Chọn gói gần nhất với mục tiêu của bạn để trao đổi về tính năng và chi phí.</p>
           <div class="hero-cta-row"><a class="btn btn-lg btn-primary" href="#pricing">Xem các gói phần mềm</a><a class="btn btn-lg btn-outline" href="contact.html?sector=software">Tư vấn dự án</a></div>
         </div>
-        
+        <figure class="intro-art">
+          <img src="images/software.webp" srcset="images/software-sm.webp 600w, images/software.webp 1200w" sizes="(max-width: 740px) 94vw, (max-width: 1100px) 50vw, 620px" width="1200" height="800" fetchpriority="high" decoding="async" alt="Giao diện mua sắm trên điện thoại">
+          <figcaption>Hình minh họa</figcaption>
+        </figure>
       </div>
     </section>
     <section class="block tint" id="pricing">
@@ -151,12 +149,87 @@
         </div>
       </div>
     </section>
-    <section class="block " id="faq">
+    <section class="block gallery" id="portfolio" aria-labelledby="gallery-title">
+      <div class="container">
+        <p class="eyebrow">Thiết kế minh họa</p>
+        <h2 id="gallery-title">Khám phá giao diện mẫu</h2>
+        <div class="filters" role="group" aria-label="Lọc theo loại sản phẩm" hidden>
+          <button type="button" data-filter="" aria-pressed="true">Tất cả</button>
+          <button type="button" data-filter="Website" aria-pressed="false">Website</button>
+          <button type="button" data-filter="Mobile App" aria-pressed="false">Mobile App</button>
+          <button type="button" data-filter="Dashboard" aria-pressed="false">Dashboard</button>
+          <button type="button" data-filter="Social Media" aria-pressed="false">Social Media</button>
+        </div>
+        <div class="projects">
+          <article data-category="Website">
+            <a href="contact.html?sector=software&amp;plan=website" aria-label="Tư vấn về Website kiến trúc">
+              <img src="images/corporate.webp" srcset="images/corporate-sm.webp 600w, images/corporate.webp 1200w" sizes="(max-width: 740px) 94vw, (max-width: 1100px) 50vw, 620px" width="1200" height="800" loading="lazy" decoding="async" alt="">
+              <h3>Website kiến trúc <span aria-hidden="true">↗</span></h3>
+            </a>
+            <p>Giới thiệu công trình theo từng dự án và nhận yêu cầu thiết kế.</p>
+          </article>
+          <article data-category="Mobile App">
+            <a href="contact.html?sector=software&amp;plan=app" aria-label="Tư vấn về Ứng dụng đặt lịch">
+              <img src="images/booking.webp" srcset="images/booking-sm.webp 600w, images/booking.webp 1200w" sizes="(max-width: 740px) 94vw, (max-width: 1100px) 50vw, 620px" width="1200" height="800" loading="lazy" decoding="async" alt="">
+              <h3>Ứng dụng đặt lịch <span aria-hidden="true">↗</span></h3>
+            </a>
+            <p>Chọn chuyên viên, xem giờ trống và đặt lịch hẹn.</p>
+          </article>
+          <article data-category="Dashboard">
+            <a href="contact.html?sector=software&amp;plan=internal" aria-label="Tư vấn về Báo cáo kinh doanh">
+              <img src="images/reports.webp" srcset="images/reports-sm.webp 600w, images/reports.webp 1200w" sizes="(max-width: 740px) 94vw, (max-width: 1100px) 50vw, 620px" width="1200" height="800" loading="lazy" decoding="async" alt="">
+              <h3>Báo cáo kinh doanh <span aria-hidden="true">↗</span></h3>
+            </a>
+            <p>Đối chiếu doanh thu và đơn hàng theo kỳ.</p>
+          </article>
+          <article data-category="Website">
+            <a href="contact.html?sector=software&amp;plan=shop" aria-label="Tư vấn về Cửa hàng đèn trực tuyến">
+              <img src="images/store.webp" srcset="images/store-sm.webp 600w, images/store.webp 1200w" sizes="(max-width: 740px) 94vw, (max-width: 1100px) 50vw, 620px" width="1200" height="800" loading="lazy" decoding="async" alt="">
+              <h3>Cửa hàng đèn trực tuyến <span aria-hidden="true">↗</span></h3>
+            </a>
+            <p>Chọn sản phẩm, xem thông số và đặt mua ngay trên web.</p>
+          </article>
+          <article data-category="Mobile App">
+            <a href="contact.html?sector=software&amp;plan=app" aria-label="Tư vấn về Quản lý công việc">
+              <img src="images/tasks.webp" srcset="images/tasks-sm.webp 600w, images/tasks.webp 1200w" sizes="(max-width: 740px) 94vw, (max-width: 1100px) 50vw, 620px" width="1200" height="800" loading="lazy" decoding="async" alt="">
+              <h3>Quản lý công việc <span aria-hidden="true">↗</span></h3>
+            </a>
+            <p>Giao việc, theo dõi tiến độ và kiểm tra thời hạn trên điện thoại.</p>
+          </article>
+          <article data-category="Social Media">
+            <a href="social-media.html#workspace-tabs" aria-label="Xem công cụ Lịch nội dung đa kênh">
+              <img src="images/social.webp" srcset="images/social-sm.webp 600w, images/social.webp 1200w" sizes="(max-width: 740px) 94vw, (max-width: 1100px) 50vw, 620px" width="1200" height="800" loading="lazy" decoding="async" alt="">
+              <h3>Lịch nội dung đa kênh <span aria-hidden="true">↗</span></h3>
+            </a>
+            <p>Xem lịch theo tuần và kiểm tra trạng thái từng bài đăng.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="block steps">
+      <div class="container">
+        <h2>Từ yêu cầu đến bàn giao</h2>
+        <div class="tiles cols-4">
+          <article><h3>Khảo sát</h3><p>Xác định người dùng, thao tác chính và dữ liệu cần chuyển.</p></article>
+          <article><h3>Thiết kế</h3><p>Thử luồng thao tác trên mẫu giao diện trước khi lập trình.</p></article>
+          <article><h3>Phát triển</h3><p>Lập trình, tích hợp và kiểm thử theo từng nhóm tính năng.</p></article>
+          <article><h3>Bàn giao</h3><p>Nghiệm thu, hướng dẫn sử dụng và thống nhất lịch bảo trì.</p></article>
+        </div>
+        <details><summary>Phạm vi bàn giao gồm những gì?</summary><p>Khi chốt báo giá, hai bên xác định cụ thể mã nguồn, thiết kế, tài liệu vận hành, tài khoản quản trị và phạm vi hỗ trợ sau triển khai.</p></details>
+      </div>
+    </section>
+    <section class="block tint" id="faq">
       <div class="container">
         <h2>Chuẩn bị yêu cầu báo giá</h2>
         <details><summary>Cần cung cấp những gì?</summary><p>Mô tả người sử dụng, việc họ cần thực hiện và các tính năng bắt buộc. Nếu đã có website hoặc phần mềm, hãy nêu rõ dữ liệu cần chuyển và chức năng muốn giữ lại.</p></details>
         <details><summary>Có thể kết hợp website và ứng dụng không?</summary><p>Bạn có thể chọn một gói chính và ghi thêm nền tảng cần kết hợp. Ví dụ, cửa hàng có thể cần website bán hàng và ứng dụng cho nhân viên xử lý đơn trên cùng kho dữ liệu.</p></details>
         <details><summary>Chi phí vận hành tính thế nào?</summary><p>Khi yêu cầu báo giá, bạn có thể đề nghị tách phí phát triển ban đầu khỏi các khoản định kỳ như tên miền, máy chủ, dịch vụ bên thứ ba và bảo trì.</p></details>
+      </div>
+    </section>
+    <section class="block brand-band">
+      <div class="container">
+        <h2>Ứng dụng của bạn cần làm được gì?</h2>
+        <a class="btn btn-primary" href="contact.html?sector=software">Yêu cầu báo giá ↗</a>
       </div>
     </section>
   </main>
@@ -187,6 +260,7 @@
         <div class="footer-col">
           <h2>Doanh nghiệp</h2>
           <a href="about.html">Về Poppi</a>
+          <a href="index.html#portfolio">Giao diện mẫu</a>
           <a href="contact.html?sector=software">Liên hệ tư vấn</a>
           <a href="privacy.html">Quyền riêng tư</a>
         </div>
@@ -198,4 +272,3 @@
   <script src="app.js"></script>
 </body>
 </html>
-
